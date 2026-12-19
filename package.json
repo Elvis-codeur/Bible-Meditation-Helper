@@ -1,6 +1,6 @@
 {
 	"name": "bible-meditation-helper",
-	"version": "1.2.0",
+	"version": "1.2.1",
 	"description": "A plugin to help meditate the bible in any language",
 	"main": "main.js",
 	"scripts": {
